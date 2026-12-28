@@ -95,7 +95,7 @@ Do NOT include:
 - Duplicate stories (same news from different outlets — pick the best source)""",
     tools=[WebSearchTool(search_context_size="high")],
     output_type=ResearchResult,
-    model="gpt-4o-mini",
+    model="gpt-6-luna",
 )
 
 curator_agent = Agent(
@@ -128,7 +128,7 @@ IMPORTANT:
 - Rank by importance (most important first).
 - Preserve the exact URLs from the research — do NOT modify or make up URLs.""",
     output_type=DigestResult,
-    model="gpt-4o-mini",
+    model="gpt-6-luna",
 )
 
 # =================================================================
