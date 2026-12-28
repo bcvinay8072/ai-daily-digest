@@ -25,7 +25,7 @@ An AI agent searches the web for the week's most important AI developments, cura
 
 | Secret | Description |
 |--------|-------------|
-| `OPENAI_API_KEY` | Your OpenAI API key (needs access to `gpt-4o-mini` and web search) |
+| `OPENAI_API_KEY` | Your OpenAI API key (needs access to `gpt-6-luna` and web search) |
 | `SMTP_EMAIL` | Your Gmail address |
 | `SMTP_PASSWORD` | Gmail App Password ([create one here](https://myaccount.google.com/apppasswords)) |
 | `RECIPIENT_EMAIL` | Where to send the digest |
